@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 180" width="580" height="180" role="img" aria-label="MEDIA SUB VAULT">
+  <defs>
+    <pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".06"/></pattern>
+    <style>
+      .s{font-family:"Inter","SF Pro Display","Helvetica Neue","PingFang SC",Arial,sans-serif}
+      .m{font-family:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace}
+      .bar{animation:g 3s ease-in-out infinite;transform-origin:32px 0}
+      @keyframes g{0%,100%{transform:scaleX(.3)}50%{transform:scaleX(1)}}
+    </style>
+  </defs>
+  <rect width="580" height="180" fill="#050505"/>
+  <rect width="580" height="180" fill="url(#d)"/>
+  <rect x=".5" y=".5" width="579" height="179" fill="none" stroke="#fff" stroke-opacity=".14"/>
+  <g stroke="#fff" stroke-width="1.5" fill="none"><path d="M0 16V0H16"/><path d="M564 180H580V164"/></g>
+  <text x="32" y="46" class="m" font-size="12" fill="#6a6a6a" letter-spacing="2">03 / PY</text>
+  <text x="548" y="46" text-anchor="end" class="m" font-size="12" fill="#fff" letter-spacing="2">↗</text>
+  <text x="30" y="96" class="s" font-size="30" font-weight="800" fill="#fff" letter-spacing="-.5">MEDIA SUB VAULT</text>
+  <text x="32" y="126" class="s" font-size="16" fill="#a8a8a8">本地媒体库 · 字幕 + 主题曲</text>
+  <rect class="bar" x="32" y="148" width="64" height="2" fill="#fff"/>
+  <text x="548" y="152" text-anchor="end" class="m" font-size="11" fill="#5a5a5a" letter-spacing="1">qqqleonardo/media_sub_vault</text>
+</svg>
